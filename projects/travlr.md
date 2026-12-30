@@ -2,6 +2,8 @@
 
 # Travlr Express
 
+[Source code and screenshots](https://github.com/end613/SNHU_CS-465) · [Run locally](https://github.com/end613/SNHU_CS-465#run-locally)
+
 **Angular · TypeScript · Node.js · Express · Handlebars · MongoDB**
 
 When a staff member changes the price of a trip, the next visitor should see that price without anyone having to edit the public page. I connected two interfaces to the same trip records and tested what happens when someone tries to change a record without signing in.
@@ -40,4 +42,4 @@ The Angular route guard helps users navigate the application. The Express API ch
 
 The current project distinguishes signed-in users from visitors. My next step would be to give editing rights to a separate staff role and test the case where a user signs in successfully but lacks permission to change a trip.
 
-*This walkthrough covers my course project. The source repository is private.*
+[Trip API routes](https://github.com/end613/SNHU_CS-465/blob/main/app_api/routes/index.js) · [Angular edit form](https://github.com/end613/SNHU_CS-465/blob/main/app_admin/src/app/edit-trip/edit-trip.component.ts) · [Edit form tests](https://github.com/end613/SNHU_CS-465/blob/main/app_admin/src/app/edit-trip/edit-trip.component.spec.ts)

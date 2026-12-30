@@ -6,9 +6,11 @@ I support employees across four offices while finishing my computer science degr
 
 ## Featured projects
 
-### [Travlr Express](https://github.com/end613/end613/blob/main/projects/travlr.md) · Angular, Express, MongoDB
+### [Travlr Express](https://github.com/end613/SNHU_CS-465) · Angular, Node.js, Express, MongoDB
 
-I connected a public travel catalog and an administrative web app to one REST API. Visitors can browse trips. Signed-in users can change the listings. [See how I tested a price change and an unauthorized edit.](https://github.com/end613/end613/blob/main/projects/travlr.md#testing-a-price-change)
+I built an Angular editor and connected it to a public travel catalog through one REST API. Change the price of a trip in the editor, refresh the catalog and the new price appears. I tested the full flow, including what happens when a visitor tries to edit a trip without signing in.
+
+[Source and screenshots](https://github.com/end613/SNHU_CS-465#travlr-express) · [How I tested it](https://github.com/end613/end613/blob/main/projects/travlr.md#testing-a-price-change) · [Run locally](https://github.com/end613/SNHU_CS-465#run-locally)
 
 ### [Search and rescue dashboard](https://github.com/end613/SNHU_CS-340) · Python, Dash, Plotly, MongoDB
 
